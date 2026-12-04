@@ -15,8 +15,8 @@ about:
     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
     See the License for the specific language governing permissions and
     limitations under the License.
-  generated: Thu Nov 26 13:13:14 2026
-  timestamp: 1795698794
+  generated: Fri Dec  4 04:50:51 2026
+  timestamp: 1796359851
   url: https://github.com/Cyclenerd/google-cloud-pricing-cost-calculator
 compute:
   instance:
@@ -1977,7 +1977,7 @@ compute:
           month_spot: 2159.7252
         southamerica-west1:
           hour: 28.9935223331507
-          hour_spot: 6.27986958904109
+          hour_spot: 6.2798695890411
           month: 21165.2713032
           month_spot: 4584.3048
         us-central1:
@@ -2078,7 +2078,7 @@ compute:
           month_spot: 21875.1296
         asia-southeast2:
           hour: 54.4787261808219
-          hour_spot: 4.95578739726027
+          hour_spot: 4.95578739726028
           month: 39769.470112
           month_spot: 3617.7248
         australia-southeast1:
@@ -2088,7 +2088,7 @@ compute:
           month_spot: 3958.4896
         australia-southeast2:
           hour: 57.5322516164384
-          hour_spot: 5.36457643835617
+          hour_spot: 5.36457643835616
           month: 41998.54368
           month_spot: 3916.1408
         europe-central2:
@@ -2684,7 +2684,7 @@ compute:
           month_3y: 8227.58931256
           month_spot: 1750.42008
         europe-west9:
-          hour: 25.6621022835069
+          hour: 25.6621022835068
           hour_spot: 8.7807981369863
           month: 18733.33466696
           month_1y: 12994.92373824
@@ -2873,7 +2873,7 @@ compute:
           month_spot: 18389.12848
         asia-southeast2:
           hour: 59.4483442368219
-          hour_spot: 5.43576339726027
+          hour_spot: 5.43576339726028
           month: 43397.29129288
           month_1y: 30106.02895728
           month_3y: 19059.50684432
@@ -2907,7 +2907,7 @@ compute:
           month_3y: 15619.53340448
           month_spot: 3335.2352
         europe-southwest1:
-          hour: 52.2091007014795
+          hour: 52.2091007014794
           hour_spot: 4.8077477260274
           month: 38112.64351208
           month_1y: 26437.94816072
@@ -3054,7 +3054,7 @@ compute:
           month_3y: 15963.48823408
           month_spot: 13184.10096
         us-south1:
-          hour: 52.2091007014794
+          hour: 52.2091007014795
           hour_spot: 12.5760848219178
           month: 38112.64351208
           month_1y: 26437.94816072
