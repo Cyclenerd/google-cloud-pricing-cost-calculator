@@ -215,6 +215,7 @@ a4x-highgpu-4g;140;False;884.00;;europe-west4
 a4x-highgpu-4g;140;False;884.00;;us-central1
 a4x-highgpu-4g;140;False;884.00;;us-east1
 a4x-highgpu-4g;140;False;884.00;;us-east4
+a4x-maxgpu-4g-metal;144;False;960.00;;europe-west1
 a4x-maxgpu-4g-metal;144;False;960.00;;us-central1
 a4x-maxgpu-4g-metal;144;False;960.00;;us-east4
 a4x-maxgpu-4g-metal;144;False;960.00;;us-east5
@@ -1193,7 +1194,6 @@ c3-highmem-176;176;False;1408.00;;europe-west10
 c3-highmem-176;176;False;1408.00;;europe-west2
 c3-highmem-176;176;False;1408.00;;europe-west3
 c3-highmem-176;176;False;1408.00;;europe-west4
-c3-highmem-176;176;False;1408.00;;europe-west8
 c3-highmem-176;176;False;1408.00;;me-central1
 c3-highmem-176;176;False;1408.00;;me-central2
 c3-highmem-176;176;False;1408.00;;northamerica-northeast1
@@ -1232,7 +1232,6 @@ c3-highmem-22;22;False;176.00;;europe-west10
 c3-highmem-22;22;False;176.00;;europe-west2
 c3-highmem-22;22;False;176.00;;europe-west3
 c3-highmem-22;22;False;176.00;;europe-west4
-c3-highmem-22;22;False;176.00;;europe-west8
 c3-highmem-22;22;False;176.00;;me-central1
 c3-highmem-22;22;False;176.00;;me-central2
 c3-highmem-22;22;False;176.00;;northamerica-northeast1
@@ -1258,7 +1257,6 @@ c3-highmem-44;44;False;352.00;;europe-west10
 c3-highmem-44;44;False;352.00;;europe-west2
 c3-highmem-44;44;False;352.00;;europe-west3
 c3-highmem-44;44;False;352.00;;europe-west4
-c3-highmem-44;44;False;352.00;;europe-west8
 c3-highmem-44;44;False;352.00;;me-central1
 c3-highmem-44;44;False;352.00;;me-central2
 c3-highmem-44;44;False;352.00;;northamerica-northeast1
@@ -1284,7 +1282,6 @@ c3-highmem-4;4;False;32.00;;europe-west10
 c3-highmem-4;4;False;32.00;;europe-west2
 c3-highmem-4;4;False;32.00;;europe-west3
 c3-highmem-4;4;False;32.00;;europe-west4
-c3-highmem-4;4;False;32.00;;europe-west8
 c3-highmem-4;4;False;32.00;;me-central1
 c3-highmem-4;4;False;32.00;;me-central2
 c3-highmem-4;4;False;32.00;;northamerica-northeast1
@@ -1310,7 +1307,6 @@ c3-highmem-88;88;False;704.00;;europe-west10
 c3-highmem-88;88;False;704.00;;europe-west2
 c3-highmem-88;88;False;704.00;;europe-west3
 c3-highmem-88;88;False;704.00;;europe-west4
-c3-highmem-88;88;False;704.00;;europe-west8
 c3-highmem-88;88;False;704.00;;me-central1
 c3-highmem-88;88;False;704.00;;me-central2
 c3-highmem-88;88;False;704.00;;northamerica-northeast1
@@ -1336,7 +1332,6 @@ c3-highmem-8;8;False;64.00;;europe-west10
 c3-highmem-8;8;False;64.00;;europe-west2
 c3-highmem-8;8;False;64.00;;europe-west3
 c3-highmem-8;8;False;64.00;;europe-west4
-c3-highmem-8;8;False;64.00;;europe-west8
 c3-highmem-8;8;False;64.00;;me-central1
 c3-highmem-8;8;False;64.00;;me-central2
 c3-highmem-8;8;False;64.00;;northamerica-northeast1
@@ -1382,7 +1377,6 @@ c3-standard-176;176;False;704.00;;europe-west1
 c3-standard-176;176;False;704.00;;europe-west2
 c3-standard-176;176;False;704.00;;europe-west3
 c3-standard-176;176;False;704.00;;europe-west4
-c3-standard-176;176;False;704.00;;europe-west8
 c3-standard-176;176;False;704.00;;europe-west9
 c3-standard-176;176;False;704.00;;me-central2
 c3-standard-176;176;False;704.00;;me-west1
@@ -1439,7 +1433,6 @@ c3-standard-22;22;False;88.00;;europe-west1
 c3-standard-22;22;False;88.00;;europe-west2
 c3-standard-22;22;False;88.00;;europe-west3
 c3-standard-22;22;False;88.00;;europe-west4
-c3-standard-22;22;False;88.00;;europe-west8
 c3-standard-22;22;False;88.00;;europe-west9
 c3-standard-22;22;False;88.00;;me-central2
 c3-standard-22;22;False;88.00;;me-west1
@@ -1505,7 +1498,6 @@ c3-standard-44;44;False;176.00;;europe-west1
 c3-standard-44;44;False;176.00;;europe-west2
 c3-standard-44;44;False;176.00;;europe-west3
 c3-standard-44;44;False;176.00;;europe-west4
-c3-standard-44;44;False;176.00;;europe-west8
 c3-standard-44;44;False;176.00;;europe-west9
 c3-standard-44;44;False;176.00;;me-central2
 c3-standard-44;44;False;176.00;;me-west1
@@ -1531,7 +1523,6 @@ c3-standard-4;4;False;16.00;;europe-west1
 c3-standard-4;4;False;16.00;;europe-west2
 c3-standard-4;4;False;16.00;;europe-west3
 c3-standard-4;4;False;16.00;;europe-west4
-c3-standard-4;4;False;16.00;;europe-west8
 c3-standard-4;4;False;16.00;;europe-west9
 c3-standard-4;4;False;16.00;;me-central2
 c3-standard-4;4;False;16.00;;me-west1
@@ -1597,7 +1588,6 @@ c3-standard-88;88;False;352.00;;europe-west1
 c3-standard-88;88;False;352.00;;europe-west2
 c3-standard-88;88;False;352.00;;europe-west3
 c3-standard-88;88;False;352.00;;europe-west4
-c3-standard-88;88;False;352.00;;europe-west8
 c3-standard-88;88;False;352.00;;europe-west9
 c3-standard-88;88;False;352.00;;me-central2
 c3-standard-88;88;False;352.00;;me-west1
@@ -1623,7 +1613,6 @@ c3-standard-8;8;False;32.00;;europe-west1
 c3-standard-8;8;False;32.00;;europe-west2
 c3-standard-8;8;False;32.00;;europe-west3
 c3-standard-8;8;False;32.00;;europe-west4
-c3-standard-8;8;False;32.00;;europe-west8
 c3-standard-8;8;False;32.00;;europe-west9
 c3-standard-8;8;False;32.00;;me-central2
 c3-standard-8;8;False;32.00;;me-west1
@@ -5193,6 +5182,7 @@ c4a-highmem-96-metal;96;False;768.00;;europe-west4
 c4a-highmem-96-metal;96;False;768.00;;us-central1
 c4a-highmem-96-metal;96;False;768.00;;us-east4
 c4a-highmem-96-metal;96;False;768.00;;us-east5
+c4a-highmem-96-metal;96;False;768.00;;us-west1
 c4a-highmem-96-metal;96;False;768.00;;us-west4
 c4a-standard-16-lssd;16;False;64.00;;africa-south1
 c4a-standard-16-lssd;16;False;64.00;;asia-east1
