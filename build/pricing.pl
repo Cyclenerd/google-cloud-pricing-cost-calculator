@@ -1012,7 +1012,8 @@ foreach my $region (@regions) {
 			$mappings{     'gce.storage.ssd.local.z4m'}    = $ssd_per_hour;
 			$mappings_1y{  'gce.storage.ssd.local.z4m.1y'} = $ssd_per_hour;
 			$mappings_3y{  'gce.storage.ssd.local.z4m.3y'} = $ssd_per_hour;
-			if ($machine !~ /-metal$/) {
+			# No Spot for bare metal and reservation-only Cluster Director (-cd) variants
+			if ($machine !~ /-metal$/ && $machine !~ /-cd$/) {
 				$mappings_spot{'gce.compute.cpu.z4m.spot'}       = $cpu;
 				$mappings_spot{'gce.compute.ram.z4m.spot'}       = $ram;
 				$mappings_spot{'gce.storage.ssd.local.z4m.spot'} = $ssd_per_hour;

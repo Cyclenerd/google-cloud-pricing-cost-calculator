@@ -20,6 +20,12 @@ instances:
     type: m4-megamem-112
   - name: m4-megamem-224
     type: m4-megamem-224
+  - name: m4-hypermem-2
+    type: m4-hypermem-2
+  - name: m4-hypermem-4
+    type: m4-hypermem-4
+  - name: m4-hypermem-8
+    type: m4-hypermem-8
 # Commitment (CUD)
 # m4-ultramem-56
   - name: m4-ultramem-56-1y
@@ -63,7 +69,17 @@ instances:
   - name: m4-ultramem-224-3y
     type: m4-ultramem-224
     commitment: 3
+# m4-hypermem-2
+  - name: m4-hypermem-2-1y
+    type: m4-hypermem-2
+    commitment: 1
+  - name: m4-hypermem-2-3y
+    type: m4-hypermem-2
+    commitment: 3
 # Spot VM
   - name: m4-ultramem-56-spot
     type: m4-ultramem-56
+    spot: true
+  - name: m4-hypermem-2-spot
+    type: m4-hypermem-2
     spot: true

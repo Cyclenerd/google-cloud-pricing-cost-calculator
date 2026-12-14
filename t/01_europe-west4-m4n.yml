@@ -1,0 +1,25 @@
+region: europe-west4
+project: gcp-gce-m4n
+
+# Memory-optimized machine type family
+# https://cloud.google.com/compute/docs/memory-optimized-machines#m4n_series
+
+instances:
+# M4N machine types
+  - name: m4n-hypermem-2
+    type: m4n-hypermem-2
+  - name: m4n-hypermem-4
+    type: m4n-hypermem-4
+  - name: m4n-hypermem-8
+    type: m4n-hypermem-8
+# Commitment (CUD)
+  - name: m4n-hypermem-2-1y
+    type: m4n-hypermem-2
+    commitment: 1
+  - name: m4n-hypermem-2-3y
+    type: m4n-hypermem-2
+    commitment: 3
+# Spot VM
+  - name: m4n-hypermem-2-spot
+    type: m4n-hypermem-2
+    spot: true

@@ -48,13 +48,15 @@ for my $mapping ('monitoring.data', 'gce.os.sles.cpu', 'gce.os.sles.sap.cpu.6.n'
 }
 my $gcp = LoadFile("$root/build/gcp.yml");
 my @machines = sort grep { /^z4m-/ } keys %{$gcp->{compute}->{instance}};
-is_deeply(\@machines, [qw(z4m-highmem-16 z4m-highmem-192 z4m-highmem-192-metal z4m-highmem-32 z4m-highmem-48)], 'exact documented machine names');
+is_deeply(\@machines, [qw(z4m-highmem-16 z4m-highmem-192 z4m-highmem-192-cd z4m-highmem-192-metal z4m-highmem-192-metal-cd z4m-highmem-32 z4m-highmem-48)], 'exact documented machine names');
 my %hardware = (
 	'z4m-highmem-16' => [16, 122, 14000],
 	'z4m-highmem-32' => [32, 244, 28000],
 	'z4m-highmem-48' => [48, 366, 42000],
 	'z4m-highmem-192' => [192, 1488, 168000],
 	'z4m-highmem-192-metal' => [192, 1536, 168000],
+	'z4m-highmem-192-cd' => [192, 1488, 168000],
+	'z4m-highmem-192-metal-cd' => [192, 1536, 168000],
 );
 for my $machine (@machines) {
 	my $definition = $gcp->{compute}->{instance}->{$machine};
@@ -90,8 +92,8 @@ for my $machine (@machines) {
 		month_spot => [0.01386, 0.0015752, 0.046976],
 	);
 	for my $model (sort keys %rates) {
-		if ($machine =~ /-metal$/ && $model eq 'month_spot') {
-			ok(!exists $cost->{$model} && !exists $cost->{hour_spot}, 'bare metal has no Spot price');
+		if ($machine =~ /-(metal|cd)$/ && $model eq 'month_spot') {
+			ok(!exists $cost->{$model} && !exists $cost->{hour_spot}, "$machine (bare metal or Cluster Director) has no Spot price");
 			next;
 		}
 		my ($cpu, $ram, $ssd) = @{$rates{$model}};

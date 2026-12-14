@@ -1839,6 +1839,15 @@ compute:
       cpu: 192
       ram: 1536
       local-ssd: 168000
+    # Cluster Director variants (reservation only)
+    z4m-highmem-192-cd:
+      cpu: 192
+      ram: 1488
+      local-ssd: 168000
+    z4m-highmem-192-metal-cd:
+      cpu: 192
+      ram: 1536
+      local-ssd: 168000
 
     # M1:
     m1-ultramem-40:
@@ -1907,6 +1916,15 @@ compute:
     m4-megamem-224:
       cpu: 224
       ram: 2976
+    m4-hypermem-2:
+      cpu: 2
+      ram: 31
+    m4-hypermem-4:
+      cpu: 4
+      ram: 62
+    m4-hypermem-8:
+      cpu: 8
+      ram: 124
     m4-hypermem-16:
       cpu: 16
       ram: 248
@@ -1918,6 +1936,15 @@ compute:
       ram: 992
 
     # M4N:
+    m4n-hypermem-2:
+      cpu: 2
+      ram: 31
+    m4n-hypermem-4:
+      cpu: 4
+      ram: 62
+    m4n-hypermem-8:
+      cpu: 8
+      ram: 124
     m4n-hypermem-16:
       cpu: 16
       ram: 248
