@@ -430,6 +430,8 @@ MY_CHECKS=(
 	'm4n-hypermem-2,245'
 	'm4n-hypermem-4,491'
 	'm4n-hypermem-8,983'
+	'm4n-megamem-224,24412'
+	'm4n-ultramem-224,43176'
 	'm4n-hypermem-2-1y,154'
 	'm4n-hypermem-2-3y,98'
 	'm4n-hypermem-2-spot,98'

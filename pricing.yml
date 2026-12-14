@@ -94732,6 +94732,178 @@ compute:
           month_spot: 5237.501216
       cpu: 112
       ram: 1488
+    m4n-megamem-224:
+      cost:
+        asia-northeast1:
+          hour: 40.9028224
+          hour_spot: 16.3608224
+          month: 29859.060352
+          month_1y: 18810.946016
+          month_3y: 11943.400352
+          month_spot: 11943.400352
+        asia-south1:
+          hour: 33.1243104
+          hour_spot: 13.2497152
+          month: 24180.746592
+          month_1y: 15233.983392
+          month_3y: 9672.292096
+          month_spot: 9672.292096
+        asia-south2:
+          hour: 33.1243104
+          hour_spot: 13.2497152
+          month: 24180.746592
+          month_1y: 15233.983392
+          month_3y: 9672.292096
+          month_spot: 9672.292096
+        asia-southeast1:
+          hour: 39.2926304
+          hour_spot: 15.7176384
+          month: 28683.620192
+          month_1y: 18071.251616
+          month_3y: 11473.876032
+          month_spot: 11473.876032
+        asia-southeast3:
+          hour: 33.4420608
+          hour_spot: 13.377104
+          month: 24412.704384
+          month_1y: 15380.415552
+          month_3y: 9765.28592
+          month_spot: 9765.28592
+        australia-southeast1:
+          hour: 39.8145216
+          hour_spot: 15.9252
+          month: 29064.600768
+          month_1y: 18310.063232
+          month_3y: 11625.396
+          month_spot: 11625.396
+        europe-central2:
+          hour: 38.5376352
+          hour_spot: 15.4156448
+          month: 28132.473696
+          month_1y: 17724.133696
+          month_3y: 11253.420704
+          month_spot: 11253.420704
+        europe-southwest1:
+          hour: 37.5844512
+          hour_spot: 15.0334784
+          month: 27436.649376
+          month_1y: 17284.63632
+          month_3y: 10974.439232
+          month_spot: 10974.439232
+        europe-west1:
+          hour: 35.0715456
+          hour_spot: 14.0283072
+          month: 25602.228288
+          month_1y: 16128.88864
+          month_3y: 10240.664256
+          month_spot: 10240.664256
+        europe-west12:
+          hour: 41.0884096
+          hour_spot: 16.4347552
+          month: 29994.539008
+          month_1y: 18895.992768
+          month_3y: 11997.371296
+          month_spot: 11997.371296
+        europe-west2:
+          hour: 36.3105632
+          hour_spot: 14.5239232
+          month: 26506.711136
+          month_1y: 16698.706784
+          month_3y: 10602.463936
+          month_spot: 10602.463936
+        europe-west3:
+          hour: 37.5844512
+          hour_spot: 15.0334784
+          month: 27436.649376
+          month_1y: 17284.63632
+          month_3y: 10974.439232
+          month_spot: 10974.439232
+        europe-west4:
+          hour: 33.4420608
+          hour_spot: 13.377104
+          month: 24412.704384
+          month_1y: 15380.415552
+          month_3y: 9765.28592
+          month_spot: 9765.28592
+        me-central2:
+          hour: 50.9618752
+          hour_spot: 20.384128
+          month: 37202.168896
+          month_1y: 23436.796
+          month_3y: 14880.41344
+          month_spot: 14880.41344
+        northamerica-northeast1:
+          hour: 35.0715456
+          hour_spot: 14.0283072
+          month: 25602.228288
+          month_1y: 16128.88864
+          month_3y: 10240.664256
+          month_spot: 10240.664256
+        northamerica-northeast2:
+          hour: 35.0715456
+          hour_spot: 14.0283072
+          month: 25602.228288
+          month_1y: 16128.88864
+          month_3y: 10240.664256
+          month_spot: 10240.664256
+        southamerica-east1:
+          hour: 50.5751008
+          hour_spot: 20.2300224
+          month: 36919.823584
+          month_1y: 23259.570688
+          month_3y: 14767.916352
+          month_spot: 14767.916352
+        southamerica-west1:
+          hour: 45.5455744
+          hour_spot: 18.2185184
+          month: 33248.269312
+          month_1y: 20946.645696
+          month_3y: 13299.518432
+          month_spot: 13299.518432
+        us-central1:
+          hour: 31.8504224
+          hour_spot: 12.74016
+          month: 23250.808352
+          month_1y: 14648.053856
+          month_3y: 9300.3168
+          month_spot: 9300.3168
+        us-east1:
+          hour: 31.8504224
+          hour_spot: 12.74016
+          month: 23250.808352
+          month_1y: 14648.053856
+          month_3y: 9300.3168
+          month_spot: 9300.3168
+        us-east4:
+          hour: 31.8504224
+          hour_spot: 12.74016
+          month: 23250.808352
+          month_1y: 14648.053856
+          month_3y: 9300.3168
+          month_spot: 9300.3168
+        us-east5:
+          hour: 31.8504224
+          hour_spot: 12.74016
+          month: 23250.808352
+          month_1y: 14648.053856
+          month_3y: 9300.3168
+          month_spot: 9300.3168
+        us-west1:
+          hour: 31.8504224
+          hour_spot: 12.74016
+          month: 23250.808352
+          month_1y: 14648.053856
+          month_3y: 9300.3168
+          month_spot: 9300.3168
+        us-west4:
+          hour: 35.873296
+          hour_spot: 14.3493184
+          month: 26187.50608
+          month_1y: 16498.021024
+          month_3y: 10475.002432
+          month_spot: 10475.002432
+      cpu: 224
+      ram: 2976
     m4n-megamem-28:
       cost:
         asia-northeast1:
@@ -95248,6 +95420,178 @@ compute:
           month_spot: 9263.106656
       cpu: 112
       ram: 2976
+    m4n-ultramem-224:
+      cost:
+        asia-northeast1:
+          hour: 72.3412864
+          hour_spot: 28.9359104
+          month: 52809.139072
+          month_1y: 33269.234912
+          month_3y: 21123.214592
+          month_spot: 21123.214592
+        asia-south1:
+          hour: 58.5839904
+          hour_spot: 23.4335872
+          month: 42766.312992
+          month_1y: 26942.998848
+          month_3y: 17106.518656
+          month_spot: 17106.518656
+        asia-south2:
+          hour: 58.5839904
+          hour_spot: 23.4335872
+          month: 42766.312992
+          month_1y: 26942.998848
+          month_3y: 17106.518656
+          month_spot: 17106.518656
+        asia-southeast1:
+          hour: 69.4930784
+          hour_spot: 27.7984128
+          month: 50729.947232
+          month_1y: 31961.002496
+          month_3y: 20292.841344
+          month_spot: 20292.841344
+        asia-southeast3:
+          hour: 59.1457728
+          hour_spot: 23.6588864
+          month: 43176.414144
+          month_1y: 27201.965472
+          month_3y: 17270.987072
+          month_spot: 17270.987072
+        australia-southeast1:
+          hour: 70.4167296
+          hour_spot: 28.165488
+          month: 51404.212608
+          month_1y: 32383.388672
+          month_3y: 20560.80624
+          month_spot: 20560.80624
+        europe-central2:
+          hour: 68.1577632
+          hour_spot: 27.2642912
+          month: 49755.167136
+          month_1y: 31347.104032
+          month_3y: 19902.932576
+          month_spot: 19902.932576
+        europe-southwest1:
+          hour: 66.4724832
+          hour_spot: 26.5883936
+          month: 48524.912736
+          month_1y: 30569.786016
+          month_3y: 19409.527328
+          month_spot: 19409.527328
+        europe-west1:
+          hour: 62.0281536
+          hour_spot: 24.8106528
+          month: 45280.552128
+          month_1y: 28525.711264
+          month_3y: 18111.776544
+          month_spot: 18111.776544
+        europe-west12:
+          hour: 72.6697216
+          hour_spot: 29.0666848
+          month: 53048.896768
+          month_1y: 33419.673312
+          month_3y: 21218.679904
+          month_spot: 21218.679904
+        europe-west2:
+          hour: 64.2194912
+          hour_spot: 25.6871968
+          month: 46880.228576
+          month_1y: 29533.501376
+          month_3y: 18751.653664
+          month_spot: 18751.653664
+        europe-west3:
+          hour: 66.4724832
+          hour_spot: 26.5883936
+          month: 48524.912736
+          month_1y: 30569.786016
+          month_3y: 19409.527328
+          month_spot: 19409.527328
+        europe-west4:
+          hour: 59.1457728
+          hour_spot: 23.6588864
+          month: 43176.414144
+          month_1y: 27201.965472
+          month_3y: 17270.987072
+          month_spot: 17270.987072
+        me-central2:
+          hour: 90.1319872
+          hour_spot: 36.0515776
+          month: 65796.350656
+          month_1y: 41450.565664
+          month_3y: 26317.651648
+          month_spot: 26317.651648
+        northamerica-northeast1:
+          hour: 62.0281536
+          hour_spot: 24.8106528
+          month: 45280.552128
+          month_1y: 28525.711264
+          month_3y: 18111.776544
+          month_spot: 18111.776544
+        northamerica-northeast2:
+          hour: 62.0281536
+          hour_spot: 24.8106528
+          month: 45280.552128
+          month_1y: 28525.711264
+          month_3y: 18111.776544
+          month_spot: 18111.776544
+        southamerica-east1:
+          hour: 89.4476128
+          hour_spot: 35.7790272
+          month: 65296.757344
+          month_1y: 41137.125856
+          month_3y: 26118.689856
+          month_spot: 26118.689856
+        southamerica-west1:
+          hour: 80.5522624
+          hour_spot: 32.2214912
+          month: 58803.151552
+          month_1y: 37046.46048
+          month_3y: 23521.688576
+          month_spot: 23521.688576
+        us-central1:
+          hour: 56.3309984
+          hour_spot: 22.5323904
+          month: 41121.628832
+          month_1y: 25906.714208
+          month_3y: 16448.644992
+          month_spot: 16448.644992
+        us-east1:
+          hour: 56.3309984
+          hour_spot: 22.5323904
+          month: 41121.628832
+          month_1y: 25906.714208
+          month_3y: 16448.644992
+          month_spot: 16448.644992
+        us-east4:
+          hour: 56.3309984
+          hour_spot: 22.5323904
+          month: 41121.628832
+          month_1y: 25906.714208
+          month_3y: 16448.644992
+          month_spot: 16448.644992
+        us-east5:
+          hour: 56.3309984
+          hour_spot: 22.5323904
+          month: 41121.628832
+          month_1y: 25906.714208
+          month_3y: 16448.644992
+          month_spot: 16448.644992
+        us-west1:
+          hour: 56.3309984
+          hour_spot: 22.5323904
+          month: 41121.628832
+          month_1y: 25906.714208
+          month_3y: 16448.644992
+          month_spot: 16448.644992
+        us-west4:
+          hour: 63.445936
+          hour_spot: 25.3783744
+          month: 46315.53328
+          month_1y: 29178.569536
+          month_3y: 18526.213312
+          month_spot: 18526.213312
+      cpu: 224
+      ram: 5952
     m4n-ultramem-56:
       cost:
         asia-northeast1:
@@ -149699,6 +150043,25 @@ compute:
         windows:
           hour: 5.152
           month: 3760.96
+    m4n-megamem-224:
+      cost:
+        rhel:
+          hour: 2.1504
+          month: 1569.792
+        rhel-sap:
+          hour: 3.36
+          month: 2452.8
+        sles:
+          hour: 0.11
+          month: 80.3
+        sles-sap:
+          hour: 0.41
+          month: 299.3
+          month_1y: 119.939
+          month_3y: 107.748
+        windows:
+          hour: 10.304
+          month: 7521.92
     m4n-megamem-28:
       cost:
         rhel:
@@ -149756,6 +150119,25 @@ compute:
         windows:
           hour: 5.152
           month: 3760.96
+    m4n-ultramem-224:
+      cost:
+        rhel:
+          hour: 2.1504
+          month: 1569.792
+        rhel-sap:
+          hour: 3.36
+          month: 2452.8
+        sles:
+          hour: 0.11
+          month: 80.3
+        sles-sap:
+          hour: 0.41
+          month: 299.3
+          month_1y: 119.939
+          month_3y: 107.748
+        windows:
+          hour: 10.304
+          month: 7521.92
     m4n-ultramem-56:
       cost:
         rhel:

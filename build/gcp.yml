@@ -1957,6 +1957,9 @@ compute:
     m4n-megamem-112:
       cpu: 112
       ram: 1488
+    m4n-megamem-224:
+      cpu: 224
+      ram: 2976
     m4n-megamem-28:
       cpu: 28
       ram: 372
@@ -1966,6 +1969,9 @@ compute:
     m4n-ultramem-112:
       cpu: 112
       ram: 2976
+    m4n-ultramem-224:
+      cpu: 224
+      ram: 5952
     m4n-ultramem-56:
       cpu: 56
       ram: 1488

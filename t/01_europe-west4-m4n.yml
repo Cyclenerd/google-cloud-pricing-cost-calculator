@@ -12,6 +12,10 @@ instances:
     type: m4n-hypermem-4
   - name: m4n-hypermem-8
     type: m4n-hypermem-8
+  - name: m4n-megamem-224
+    type: m4n-megamem-224
+  - name: m4n-ultramem-224
+    type: m4n-ultramem-224
 # Commitment (CUD)
   - name: m4n-hypermem-2-1y
     type: m4n-hypermem-2
