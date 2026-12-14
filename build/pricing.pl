@@ -463,10 +463,11 @@ foreach my $disk (keys %{ $gcp->{'compute'}->{'storage'} }) {
 		elsif ($disk eq 'balanced-replicated') { $mapping = 'gce.storage.ssd.balanced.replicated'; }
 		# Snapshot
 		elsif ($disk eq 'snapshot')            { $mapping = 'gce.storage.snapshot'; }
-		# Local SSD for C4, C4A and C4D
+		# Local SSD for C4, C4A, C4D and H4D
 		elsif ($disk eq 'local-c4')            { $mapping = 'gce.storage.ssd.local.c4'; }
 		elsif ($disk eq 'local-c4a')           { $mapping = 'gce.storage.ssd.local.c4a'; }
 		elsif ($disk eq 'local-c4d')           { $mapping = 'gce.storage.ssd.local.c4d'; }
+		elsif ($disk eq 'local-h4d')           { $mapping = 'gce.storage.ssd.local.h4d'; }
 		# Z4D highmem with highlssd or standardlssd
 		elsif ($disk eq 'local-z4d-highmem-highlssd')     { $mapping = 'gce.storage.ssd.local.z4d.highmem.highlssd'; }
 		elsif ($disk eq 'local-z4d-highmem-standardlssd') { $mapping = 'gce.storage.ssd.local.z4d.highmem.standardlssd'; }
@@ -965,6 +966,17 @@ foreach my $region (@regions) {
 			$mappings_3y{  'gce.compute.ram.h3.3y'}   = $ram;
 			$mappings_spot{'gce.compute.ram.h3.spot'} = $ram;
 		}
+		# H4D
+		elsif ($type eq 'h4d') {
+			$mappings{     'gce.compute.cpu.h4d'}      = $cpu;
+			$mappings_1y{  'gce.compute.cpu.h4d.1y'}   = $cpu;
+			$mappings_3y{  'gce.compute.cpu.h4d.3y'}   = $cpu;
+			$mappings_spot{'gce.compute.cpu.h4d.spot'} = $cpu;
+			$mappings{     'gce.compute.ram.h4d'}      = $ram;
+			$mappings_1y{  'gce.compute.ram.h4d.1y'}   = $ram;
+			$mappings_3y{  'gce.compute.ram.h4d.3y'}   = $ram;
+			$mappings_spot{'gce.compute.ram.h4d.spot'} = $ram;
+		}
 		# Z3
 		elsif ($type eq 'z3') {
 			$mappings{     'gce.compute.cpu.z3'}      = $cpu;
@@ -1190,7 +1202,7 @@ foreach my $region (@regions) {
 		my $costs_local_ssd_month_1y   = $gcp->{'compute'}->{'storage'}->{'local'}->{'cost'}->{$region}->{'month_1y'}   * $local_ssd || 0;
 		my $costs_local_ssd_month_3y   = $gcp->{'compute'}->{'storage'}->{'local'}->{'cost'}->{$region}->{'month_3y'}   * $local_ssd || 0;
 		my $costs_local_ssd_month_spot = $gcp->{'compute'}->{'storage'}->{'local'}->{'cost'}->{$region}->{'month_spot'} * $local_ssd || 0;
-		# Overwirte local SSD for C4, C4A, C4D
+		# Overwirte local SSD for C4, C4A, C4D, H4D
 		if ($type eq 'c4') {
 			$costs_local_ssd_month      = $gcp->{'compute'}->{'storage'}->{'local-c4'}->{'cost'}->{$region}->{'month'}      * $local_ssd || 0;
 			$costs_local_ssd_month_1y   = $gcp->{'compute'}->{'storage'}->{'local-c4'}->{'cost'}->{$region}->{'month_1y'}   * $local_ssd || 0;
@@ -1208,6 +1220,12 @@ foreach my $region (@regions) {
 			$costs_local_ssd_month_1y   = $gcp->{'compute'}->{'storage'}->{'local-c4d'}->{'cost'}->{$region}->{'month_1y'}   * $local_ssd || 0;
 			$costs_local_ssd_month_3y   = $gcp->{'compute'}->{'storage'}->{'local-c4d'}->{'cost'}->{$region}->{'month_3y'}   * $local_ssd || 0;
 			$costs_local_ssd_month_spot = $gcp->{'compute'}->{'storage'}->{'local-c4d'}->{'cost'}->{$region}->{'month_spot'} * $local_ssd || 0;
+		}
+		if ($type eq 'h4d') {
+			$costs_local_ssd_month      = $gcp->{'compute'}->{'storage'}->{'local-h4d'}->{'cost'}->{$region}->{'month'}      * $local_ssd || 0;
+			$costs_local_ssd_month_1y   = $gcp->{'compute'}->{'storage'}->{'local-h4d'}->{'cost'}->{$region}->{'month_1y'}   * $local_ssd || 0;
+			$costs_local_ssd_month_3y   = $gcp->{'compute'}->{'storage'}->{'local-h4d'}->{'cost'}->{$region}->{'month_3y'}   * $local_ssd || 0;
+			$costs_local_ssd_month_spot = $gcp->{'compute'}->{'storage'}->{'local-h4d'}->{'cost'}->{$region}->{'month_spot'} * $local_ssd || 0;
 		}
 		if ($type eq 'z4d' && $machine =~ /-highmem/ && $machine =~ /-highlssd/) {
 			$costs_local_ssd_month      = $gcp->{'compute'}->{'storage'}->{'local-z4d-highmem-highlssd'}->{'cost'}->{$region}->{'month'}      * $local_ssd || 0;

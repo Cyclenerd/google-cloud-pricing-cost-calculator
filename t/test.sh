@@ -287,6 +287,21 @@ MY_CHECKS=(
 	'gcp-gce-h3,europe-west4,vm,h3-standard-88,h3-standard-88-1y,3095'
 	'gcp-gce-h3,europe-west4,vm,h3-standard-88,h3-standard-88-3y,2265'
 
+# 01_europe-west4-h4d.yml
+	# H4D machine types
+	'h4d-standard-192,6134'
+	'h4d-highmem-192,6907'
+	'h4d-highmem-192-lssd,7361'
+	# H4D Commitment (CUD)
+	'gcp-gce-h4d,europe-west4,vm,h4d-standard-192,h4d-standard-192-1y,4601'
+	'gcp-gce-h4d,europe-west4,vm,h4d-standard-192,h4d-standard-192-3y,3067'
+	'gcp-gce-h4d,europe-west4,vm,h4d-highmem-192,h4d-highmem-192-1y,5180'
+	'gcp-gce-h4d,europe-west4,vm,h4d-highmem-192,h4d-highmem-192-3y,3453'
+	'gcp-gce-h4d,europe-west4,vm,h4d-highmem-192-lssd,h4d-highmem-192-lssd-1y,5521'
+	'gcp-gce-h4d,europe-west4,vm,h4d-highmem-192-lssd,h4d-highmem-192-lssd-3y,3680'
+	# H4D Spot VM
+	'gcp-gce-h4d,europe-west4,vm,h4d-highmem-192-lssd,h4d-highmem-192-lssd-spot,2276'
+
 # 01_europe-west4-z3.yml
 	# Z3 machine types
 	'z3-highmem-88,10108'  # 9964

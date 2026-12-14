@@ -170,13 +170,15 @@ compute:
       type: pd-balanced
     snapshot:
       type: pd-snapshot
-    # Local SSD for C4, C4A, C4D, Z4D, Z4M
+    # Local SSD for C4, C4A, C4D, H4D, Z4D, Z4M
     local-c4:
       type: included-lssd-c4
     local-c4a:
       type: included-lssd-c4a
     local-c4d:
       type: included-lssd-c4d
+    local-h4d:
+      type: included-lssd-h4d
     local-z4d-highmem-highlssd:
       type: included-lssd-z4d-highmem-standardlssd
     local-z4d-highmem-standardlssd:
@@ -2124,6 +2126,18 @@ compute:
     h3-standard-88:
       cpu: 88
       ram: 352
+
+    # H4D: https://cloud.google.com/compute/docs/compute-optimized-machines#h4d_series
+    h4d-highmem-192:
+      cpu: 192
+      ram: 1488
+    h4d-highmem-192-lssd:
+      cpu: 192
+      ram: 1488
+      local-ssd: 3750
+    h4d-standard-192:
+      cpu: 192
+      ram: 720
 
     # Z3:
     # Starting in June 2025, the Z3 machine types will have new names.

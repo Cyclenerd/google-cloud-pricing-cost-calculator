@@ -1,0 +1,35 @@
+region: europe-west4
+project: gcp-gce-h4d
+
+instances:
+  - name: h4d-standard-192
+    type: h4d-standard-192
+  - name: h4d-highmem-192
+    type: h4d-highmem-192
+  - name: h4d-highmem-192-lssd
+    type: h4d-highmem-192-lssd
+
+# Commitment (CUD)
+  - name: h4d-standard-192-1y
+    type: h4d-standard-192
+    commitment: 1
+  - name: h4d-standard-192-3y
+    type: h4d-standard-192
+    commitment: 3
+  - name: h4d-highmem-192-1y
+    type: h4d-highmem-192
+    commitment: 1
+  - name: h4d-highmem-192-3y
+    type: h4d-highmem-192
+    commitment: 3
+  - name: h4d-highmem-192-lssd-1y
+    type: h4d-highmem-192-lssd
+    commitment: 1
+  - name: h4d-highmem-192-lssd-3y
+    type: h4d-highmem-192-lssd
+    commitment: 3
+
+# Spot VM
+  - name: h4d-highmem-192-lssd-spot
+    type: h4d-highmem-192-lssd
+    spot: true

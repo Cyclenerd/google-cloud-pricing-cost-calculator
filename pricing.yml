@@ -15,8 +15,8 @@ about:
     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
     See the License for the specific language governing permissions and
     limitations under the License.
-  generated: Mon Dec 14 19:10:52 2026
-  timestamp: 1797275452
+  generated: Mon Dec 14 19:37:31 2026
+  timestamp: 1797277051
   url: https://github.com/Cyclenerd/google-cloud-pricing-cost-calculator
 compute:
   instance:
@@ -2294,7 +2294,7 @@ compute:
           month_spot: 3256.352
         asia-southeast1:
           hour: 14.2847866209041
-          hour_spot: 5.98279550684932
+          hour_spot: 5.98279550684931
           month: 10427.89423326
           month_1y: 7234.27638896
           month_3y: 4579.66359028
@@ -3054,7 +3054,7 @@ compute:
           month_3y: 15963.48823408
           month_spot: 12531.91896
         us-south1:
-          hour: 52.2091007014795
+          hour: 52.2091007014794
           hour_spot: 12.5760848219178
           month: 38112.64351208
           month_1y: 26437.94816072
@@ -86092,6 +86092,145 @@ compute:
           month_spot: 400.8576
       cpu: 88
       ram: 352
+    h4d-highmem-192:
+      cost:
+        asia-south1:
+          hour: 12.3801216
+          hour_spot: 3.096048
+          month: 9037.488768
+          month_1y: 6778.445952
+          month_3y: 4519.140336
+          month_spot: 2260.11504
+        asia-southeast1:
+          hour: 11.495328
+          hour_spot: 3.041904
+          month: 8391.58944
+          month_1y: 6294.382368
+          month_3y: 4196.33784
+          month_spot: 2220.58992
+        europe-west4:
+          hour: 9.4619616
+          hour_spot: 2.926368
+          month: 6907.231968
+          month_1y: 5180.695536
+          month_3y: 3453.973392
+          month_spot: 2136.24864
+        us-central1:
+          hour: 8.842944
+          hour_spot: 4.516176
+          month: 6455.34912
+          month_1y: 4841.802672
+          month_3y: 3227.961888
+          month_spot: 3296.80848
+        us-east1:
+          hour: 8.842944
+          hour_spot: 4.516176
+          month: 6455.34912
+          month_1y: 4841.802672
+          month_3y: 3227.961888
+          month_spot: 3296.80848
+        us-west1:
+          hour: 8.842944
+          hour_spot: 4.516176
+          month: 6455.34912
+          month_1y: 4841.802672
+          month_3y: 3227.961888
+          month_spot: 3296.80848
+      cpu: 192
+      ram: 1488
+    h4d-highmem-192-lssd:
+      cost:
+        asia-south1:
+          hour: 13.1937277643836
+          hour_spot: 3.29947265753425
+          month: 9631.421268
+          month_1y: 7223.893452
+          month_3y: 4816.106586
+          month_spot: 2408.61504
+        asia-southeast1:
+          hour: 12.2508194383562
+          hour_spot: 3.24224646575342
+          month: 8943.09819
+          month_1y: 6708.011118
+          month_3y: 4472.09409
+          month_spot: 2366.83992
+        europe-west4:
+          hour: 10.0837891684932
+          hour_spot: 3.11849128767123
+          month: 7361.166093
+          month_1y: 5521.143036
+          month_3y: 3680.942142
+          month_spot: 2276.49864
+        us-central1:
+          hour: 9.42409126027397
+          hour_spot: 4.81309380821918
+          month: 6879.58662
+          month_1y: 5159.978922
+          month_3y: 3440.080638
+          month_spot: 3513.55848
+        us-east1:
+          hour: 9.42409126027397
+          hour_spot: 4.81309380821918
+          month: 6879.58662
+          month_1y: 5159.978922
+          month_3y: 3440.080638
+          month_spot: 3513.55848
+        us-west1:
+          hour: 9.42409126027397
+          hour_spot: 4.81309380821918
+          month: 6879.58662
+          month_1y: 5159.978922
+          month_3y: 3440.080638
+          month_spot: 3513.55848
+      cpu: 192
+      local-ssd: 3750
+      ram: 1488
+    h4d-standard-192:
+      cost:
+        asia-south1:
+          hour: 10.995264
+          hour_spot: 2.74968
+          month: 8026.54272
+          month_1y: 6020.01216
+          month_3y: 4013.49912
+          month_spot: 2007.2664
+        asia-southeast1:
+          hour: 10.209696
+          hour_spot: 2.70168
+          month: 7453.07808
+          month_1y: 5590.1064
+          month_3y: 3726.80184
+          month_spot: 1972.2264
+        europe-west4:
+          hour: 8.403504
+          hour_spot: 2.5992
+          month: 6134.55792
+          month_1y: 4601.04984
+          month_3y: 3067.52424
+          month_spot: 1897.416
+        us-central1:
+          hour: 7.85376
+          hour_spot: 4.0116
+          month: 5733.2448
+          month_1y: 4300.05624
+          month_3y: 2866.7976
+          month_spot: 2928.468
+        us-east1:
+          hour: 7.85376
+          hour_spot: 4.0116
+          month: 5733.2448
+          month_1y: 4300.05624
+          month_3y: 2866.7976
+          month_spot: 2928.468
+        us-west1:
+          hour: 7.85376
+          hour_spot: 4.0116
+          month: 5733.2448
+          month_1y: 4300.05624
+          month_3y: 2866.7976
+          month_spot: 2928.468
+      cpu: 192
+      ram: 720
     m1-megamem-96:
       cost:
         africa-south1:
@@ -149416,6 +149555,63 @@ compute:
         windows:
           hour: 4.048
           month: 2955.04
+    h4d-highmem-192:
+      cost:
+        rhel:
+          hour: 1.8432
+          month: 1345.536
+        rhel-sap:
+          hour: 2.88
+          month: 2102.4
+        sles:
+          hour: 0.11
+          month: 80.3
+        sles-sap:
+          hour: 0.41
+          month: 299.3
+          month_1y: 119.939
+          month_3y: 107.748
+        windows:
+          hour: 8.832
+          month: 6447.36
+    h4d-highmem-192-lssd:
+      cost:
+        rhel:
+          hour: 1.8432
+          month: 1345.536
+        rhel-sap:
+          hour: 2.88
+          month: 2102.4
+        sles:
+          hour: 0.11
+          month: 80.3
+        sles-sap:
+          hour: 0.41
+          month: 299.3
+          month_1y: 119.939
+          month_3y: 107.748
+        windows:
+          hour: 8.832
+          month: 6447.36
+    h4d-standard-192:
+      cost:
+        rhel:
+          hour: 1.8432
+          month: 1345.536
+        rhel-sap:
+          hour: 2.88
+          month: 2102.4
+        sles:
+          hour: 0.11
+          month: 80.3
+        sles-sap:
+          hour: 0.41
+          month: 299.3
+          month_1y: 119.939
+          month_3y: 107.748
+        windows:
+          hour: 8.832
+          month: 6447.36
     m1-megamem-96:
       cost:
         rhel:
@@ -156806,6 +157002,76 @@ compute:
           month_3y: 0.0810936
           month_spot: 0.0314
       type: included-lssd-c4d
+    local-h4d:
+      cost:
+        africa-south1: {}
+        asia-east1: {}
+        asia-east2: {}
+        asia-northeast1: {}
+        asia-northeast2: {}
+        asia-northeast3: {}
+        asia-south1:
+          month: 0.158382
+          month_1y: 0.118786
+          month_3y: 0.079191
+          month_spot: 0.0396
+        asia-south2: {}
+        asia-southeast1:
+          month: 0.147069
+          month_1y: 0.110301
+          month_3y: 0.073535
+          month_spot: 0.039
+        asia-southeast2: {}
+        asia-southeast3: {}
+        australia-southeast1: {}
+        australia-southeast2: {}
+        europe-central2: {}
+        europe-north1: {}
+        europe-north2: {}
+        europe-southwest1: {}
+        europe-west1: {}
+        europe-west10: {}
+        europe-west12: {}
+        europe-west2: {}
+        europe-west3: {}
+        europe-west4:
+          month: 0.1210491
+          month_1y: 0.090786
+          month_3y: 0.060525
+          month_spot: 0.0374
+        europe-west6: {}
+        europe-west8: {}
+        europe-west9: {}
+        me-central1: {}
+        me-central2: {}
+        me-west1: {}
+        northamerica-northeast1: {}
+        northamerica-northeast2: {}
+        northamerica-south1: {}
+        southamerica-east1: {}
+        southamerica-west1: {}
+        us-central1:
+          month: 0.11313
+          month_1y: 0.084847
+          month_3y: 0.056565
+          month_spot: 0.0578
+        us-east1:
+          month: 0.11313
+          month_1y: 0.084847
+          month_3y: 0.056565
+          month_spot: 0.0578
+        us-east4: {}
+        us-east5: {}
+        us-south1: {}
+        us-west1:
+          month: 0.11313
+          month_1y: 0.084847
+          month_3y: 0.056565
+          month_spot: 0.0578
+        us-west2: {}
+        us-west3: {}
+        us-west4: {}
+      type: included-lssd-h4d
     local-z4d-highmem-highlssd:
       cost:
         africa-south1: {}
