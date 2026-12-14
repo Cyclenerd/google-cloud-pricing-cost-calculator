@@ -418,6 +418,21 @@ MY_CHECKS=(
 	'm4-ultramem-224-1y,20358'
 	'm4-ultramem-224-3y,10351'
 	'm4-ultramem-56-spot,'
+	'm4-hypermem-2,148'
+	'm4-hypermem-4,296'
+	'm4-hypermem-8,593'
+	'm4-hypermem-2-1y,87'
+	'm4-hypermem-2-3y,44'
+	'm4-hypermem-2-spot'
+
+# 01_europe-west4-m4n.yml
+	# M4N machine types
+	'm4n-hypermem-2,245'
+	'm4n-hypermem-4,491'
+	'm4n-hypermem-8,983'
+	'm4n-hypermem-2-1y,154'
+	'm4n-hypermem-2-3y,98'
+	'm4n-hypermem-2-spot,98'
 
 # 01_europe-west4-n1.yml
 	# N1 machine types
@@ -654,6 +669,8 @@ MY_CHECKS=(
 	'z4m-highmem-48,7198'
 	'z4m-highmem-192,28864'
 	'z4m-highmem-192-metal,29002'
+	'z4m-highmem-192-cd,28864'
+	'z4m-highmem-192-metal-cd,29002'
 	'z4m-highmem-16-1y,1631'
 	'z4m-highmem-16-3y,1055'
 	'z4m-highmem-16-spot,959'

@@ -14,6 +14,10 @@ instances:
     type: z4m-highmem-192
   - name: z4m-highmem-192-metal
     type: z4m-highmem-192-metal
+  - name: z4m-highmem-192-cd
+    type: z4m-highmem-192-cd
+  - name: z4m-highmem-192-metal-cd
+    type: z4m-highmem-192-metal-cd
   - name: z4m-highmem-16-1y
     type: z4m-highmem-16
     commitment: 1
