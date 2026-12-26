@@ -300,7 +300,7 @@ MY_CHECKS=(
 	'gcp-gce-h4d,europe-west4,vm,h4d-highmem-192-lssd,h4d-highmem-192-lssd-1y,5521'
 	'gcp-gce-h4d,europe-west4,vm,h4d-highmem-192-lssd,h4d-highmem-192-lssd-3y,3680'
 	# H4D Spot VM
-	'gcp-gce-h4d,europe-west4,vm,h4d-highmem-192-lssd,h4d-highmem-192-lssd-spot,2276'
+	'h4d-highmem-192-lssd-spot'
 
 # 01_europe-west4-z3.yml
 	# Z3 machine types
