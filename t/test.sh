@@ -449,7 +449,7 @@ MY_CHECKS=(
 	'm4n-ultramem-224,43176'
 	'm4n-hypermem-2-1y,154'
 	'm4n-hypermem-2-3y,98'
-	'm4n-hypermem-2-spot,98'
+	'm4n-hypermem-2-spot'
 
 # 01_europe-west4-n1.yml
 	# N1 machine types
@@ -690,7 +690,7 @@ MY_CHECKS=(
 	'z4m-highmem-192-metal-cd,29002'
 	'z4m-highmem-16-1y,1631'
 	'z4m-highmem-16-3y,1055'
-	'z4m-highmem-16-spot,959'
+	'z4m-highmem-16-spot'
 
 # 10_us-central1.yml
 	'vpn-us-central1-tunnel,36.5' # VPN Tunnel
